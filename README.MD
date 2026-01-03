@@ -1,4 +1,4 @@
-# SSMark: Evaluate LLMs on an Italian Medical Residency Admission Benchmark
+# SSM Benchmark: Evaluating LLMs on an Italian Medical Residency Admission Test
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-CC--BY--NC%204.0-orange)](https://creativecommons.org/licenses/by-nc/4.0/deed.en)
