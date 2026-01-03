@@ -19,7 +19,7 @@
 
 The SSM (Italian State Exam for Medical Specializations - *Selezione Scuole di Specializzazione Medica*) is the official test provided by the Italian Ministry of University that each year over 15,000 medical doctors take to access positions in Italy. 
 
-**SSM Benchmark** is a standardized evaluation framework for assessing the medical knowledge and reasoning capabilities of LLMs on authentic Italian medical examination questions.
+**SSM Benchmark** is a standardized evaluation framework for assessing the medical knowledge and reasoning capabilities of LLMs on Italian medical examination questions.
 
 ## Dataset Overview
 
