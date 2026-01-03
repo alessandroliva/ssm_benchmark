@@ -1,0 +1,1290 @@
+[IMAGE]
+Prova generale del 20/07/2021
+In tutti i quesiti proposti la soluzione è la risposta alla lettera A)
+Domanda 1: (codice domanda: ssm202110228854)
+A una donna di 66 anni viene riscontrata una fibrillazione atriale. Quale dei seguenti score è indicato calcolare per decidere
+l'eventuale inizio di una terapia anticoagulante?
+A: CHADS-VASC2
+B: HAS BLEED
+C: SOFA SCORE
+D: ABCD2
+E: WELLS
+Domanda 2: (codice domanda: ssm202110228904)
+Un anziano viene ricoverato in pneumologia per il trattamento di una polmonite con piperacillina/tazobactam endovena. Dopo
+alcuni giorni compare diarrea non associata a febbre né a dolore addominale. Nel sospetto di una diarrea da Clostridium difficile,
+quale dei seguenti interventi è prioritario?
+A: Test delle feci per dosaggio dell'antigene e delle tossine del Clostridium difficile
+B: Sospendere la terapia antibiotica per la polmonite
+C: Iniziare empiricamente una nuova terapia antibiotica con tigeciclina
+D: Modificare la terapia antibiotica con meropenem in sostituzione della piperacillina/tazobactam
+E: Iniziare empiricamente una nuova terapia antibiotica con vancomicina endovena
+Domanda 3: (codice domanda: ssm202110228954)
+Un uomo di 56 anni, forte fumatore, giunge in Pronto Soccorso per comparsa improvvisa di dolore toracico trafittivo
+all'emitorace sinistro e dispnea. Viene eseguita una radiografia del torace che fornisce l'immagine seguente:
+[IMAGE]
+Qual è la diagnosi più probabile?
+A: Pneumotorace spontaneo sinistro
+B: Neoplasia polmonare destra
+C: Polmonite basale sinistra
+D: Edema polmonare
+E: Versamento pleurico sinistro
+Domanda 4: (codice domanda: ssm202110229004)
+Quale dei seguenti farmaci NON è indicato nel trattamento dello scompenso cardiaco cronico?
+A: Indacaterolo
+B: Ramipril
+C: Bisoprololo
+D: Valsartan/Sacubitril
+E: Ivabradina
+Domanda 5: (codice domanda: ssm202110229054)
+Una donna di 75 anni ipertesa, affetta da scompenso cardiaco, si presenta in Pronto Soccorso per la comparsa di palpitazioni da
+almeno tre giorni. Alla visita viene riscontrata P.A. 145/90, FC 140 aritmica. All'ECG viene riscontrata una fibrillazione atriale
+130 FVM. Quali delle seguenti scelte terapeutiche è indicata in prima istanza?
+A: Controllo della frequenza e inizio della terapia anticoagulante
+B: Cardioversione elettrica e inizio della terapia con aspirina
+C: Cardioversione farmacologica e inizio della terapia anticoagulante solo in caso di mancata cardioversione
+D: Solo controllo della frequenza
+E: Solo cardioversione farmacologica
+Domanda 6: (codice domanda: ssm202110229104)
+Un uomo di 78 anni viene ricoverato in Ospedale con diagnosi di polmonite complicata da insufficienza respiratoria acuta.
+Durante il ricovero mostra valori elevati di glicemia in assenza di una diagnosi precedente di diabete mellito. Quale dei seguenti
+esami è necessario per la diagnosi differenziale tra iperglicemia da stress e diabete misconosciuto?
+A: HbA1c
+B: Profilo glicemico
+C: Glicemia post-prandiale
+D: Microalbuminuria
+E: Glicosuria delle 24 h
+Domanda 7: (codice domanda: ssm202110229154)
+Un uomo di 78 anni affetto da diabete mellito di tipo 2 si presenta al Pronto Soccorso per febbre elevata (39 °C) a carattere
+intermittente preceduta da brivido scuotente. Nel sospetto di una sepsi quale dei seguenti esami è prioritario richiedere nella
+prima ora?
+A: Emocoltura
+B: HbA1c
+C: Procalcitonina
+D: Ferritina
+E: Profilo Glicemico
+Domanda 8: (codice domanda: ssm202110229204)
+Una donna di 50 anni esegue, su consiglio del nefrologo, una serie di analisi a seguito del rilievo di ipertensione moderato-grave.
+Si riscontra attività reninica plasmatica ridotta e ipokaliemia con normali livelli di adrenalina e noradrenalina urinaria. Quale tra
+le seguenti potrebbe essere la causa dell'ipertensione?
+A: Iperaldosteronismo primitivo
+B: Feocromocitoma
+C: Iposurrenalismo
+D: Ipertiroidismo
+E: Ipertensione nefrovascolare
+Domanda 9: (codice domanda: ssm202110229254)
+Una donna di 55 anni, in completo benessere, esegue degli esami ematochimici ed esami urine di controllo. La donna è in
+menopausa da circa 4 anni. In anamnesi riferisce ipertensione arteriosa e osteopenia.
+L'esame microscopico del sedimento urinario mostra presenza di scarsa flora batterica.
+Quale tra i seguenti è l'approccio terapeutico più corretto?
+A: Non vi è indicazione ad alcuna terapia antibiotica
+B: Fosfomicina 3 grammi, singola somministrazione
+C: Trimetoprim-sulfametoxazolo 160-800 mg x 2 die per 3 giorni
+D: Esecuzione di urinocoltura per identificare i microrganismi coinvolti e successivo trattamento mirato
+E: Nitrofurantoina 100 mg x 2 die per 5 giorni
+Domanda 10: (codice domanda: ssm202110229304)
+Un uomo di 63 anni si presenta all'attenzione medica riferendo scarso appetito, astenia, mal di testa e confusione. Dall'anamnesi
+emerge che ha assunto dosi eccessive di antiacidi. Viene posto il sospetto di sindrome latte-alcali. Quale alterazione elettrolitica è
+tipicamente associata a tale sindrome?
+A: Ipercalcemia
+B: Ipokaliemia
+C: Iponatriemia
+D: Ipocloremia
+E: Ipermagnesemia
+Domanda 11: (codice domanda: ssm202110229354)
+In caso di fibrillazione ventricolare, la defibrillazione elettrica deve essere eseguita:
+A: Immediatamente
+B: Dopo un tentativo di defibrillazione farmacologica con lidocaina
+C: Dopo aver pre-ossigenato
+D: Dopo un tentativo di defibrillazione farmacologica con amiodarone
+E: Dopo aver eseguito un ECG a 12 derivazioni
+Domanda 12: (codice domanda: ssm202110229404)
+La valutazione TC di un assistito evidenzia una dissecazione dell'aorta ascendente, senza coinvolgimento dell'arco aortico.
+Questo tipo di dissecazione, secondo la classificazione di DeBakey, è definita:
+A: tipo II
+B: tipo I
+C: tipo III
+D: tipo B
+E: tipo IV
+Domanda 13: (codice domanda: ssm202110229454)
+A causa di una perforazione intestinale, un uomo sviluppa uno stato settico con insufficienza renale acuta.
+Oltre all'aumento della creatinina plasmatica, quale delle seguenti alterazioni plasmatiche o urinarie sarà verosimilmente
+presente?
+A: Acidosi metabolica
+B: Riduzione dell'azotemia
+C: Ipokaliemia
+D: Riduzione del peso specifico urinario
+E: Ipercalcemia
+Domanda 14: (codice domanda: ssm202110229504)
+Un uomo di 78 anni, costretto a letto da due settimane in seguito ad intervento di endoprotesi per frattura del collo femorale,
+presenta una lesione cutanea in regione sacrale, ovalare, a margini irregolari, di colorito rosso-violaceo, che non cambia colore
+alla digitopressione, senza segni di perdita di sostanza. Si tratta di:
+A: Lesione da pressione stadio I
+B: Lesione da pressione stadio II
+C: Eritema da pannolone
+D: Ematoma post-chirurgico
+E: Dermatite da contatto
+Domanda 15: (codice domanda: ssm202110229554)
+Il trattamento della frattura di femore prossimale in età molto avanzata:
+A: E' chirurgico in assenza di controindicazioni assolute all'intervento
+B: E' generalmente conservativo per l'aumentato rischio di complicanze chirurgiche
+C: Si ottiene mediante immobilizzazione dell'arto con apparecchio gessato
+D: Non va considerato prima che siano trascorse almeno 48 ore dalla frattura
+E: Viene effettuato solamente in anestesia generale
+Domanda 16: (codice domanda: ssm202110229604)
+Un uomo di 82 anni esegue un elettrocardiogramma a 12 derivazioni che mostra un blocco di branca sinistra di nuovo riscontro
+(il reperto non era presente a un medesimo controllo eseguito 6 mesi prima). Egli è asintomatico. L'anamnesi è positiva per
+ipertensione arteriosa, per la quale assume un ACE-inibitore.
+Alla luce del riscontro di tale reperto, quale approfondimento diagnostico è consigliabile eseguire in prima battuta?
+A: Ecocardiografia transtoracica
+B: Risonanza magnetica cardiaca
+C: Scintigrafia miocardica
+D: Coronarografia
+E: Nessun approfondimento: tale reperto è di normale riscontro in soggetti > 75 anni
+Domanda 17: (codice domanda: ssm202110229654)
+Per chemioterapia adiuvante si intende:
+A: Un trattamento chemioterapico somministrato a scopo precauzionale dopo un intervento chirurgico radicale
+B: Un trattamento chemioterapico somministrato prima e dopo un intervento chirurgico ad intento radicale
+C: Un trattamento chemioterapico somministrato prima dell'intervento chirurgico per ridurre le dimensioni del
+tumore ed "aiutare" il chirurgo nel poter eseguire una chirurgia conservativa
+D: Un trattamento chemioterapico somministrato nelle fasi terminali della malattia per alleviare i sintomi
+E: Un trattamento somministrato durante l'intervento chirurgico per "aiutare" il chirurgo a sterilizzare i margini di
+resezione.
+Domanda 18: (codice domanda: ssm202110229704)
+Un uomo caucasico di 60 anni, ex fumatore, lamenta persistenza di tosse da più di 4 mesi e viene sottoposto agli accertamenti del
+caso. Gli esami radiologici documentano una lesione polmonare periferica di circa 4 cm al polmone destro e diffuse metastasi
+epatiche. La tipizzazione istopatologica della lesione pone la diagnosi di carcinoma polmonare non a piccole cellule del tipo
+adenocarcinoma.
+Considerata la tipologia del tumore, in base alle conoscenze attuali, quali caratterizzazioni biomolecolari è più opportuno
+richiedere tra le seguenti per valutare la strategia terapeutica ottimale?
+A: EGFR, ALK, PDL1
+B: Bcr-Abl, ALK, HER2
+C: HER2, BRAF, VEGF
+D: NRAS, PI3K, KRAS
+E: m-TOR, VEGF, HER2
+Domanda 19: (codice domanda: ssm202110229754)
+Ad un uomo di 61 anni, che ha eseguito accertamenti per il recente riscontro di ipertensione arteriosa, viene posta diagnosi di
+microcitoma polmonare metastatico. All'esame clinico PA 160/100, FC 58 BPM. Gli esami di laboratorio mostrano GB
+11.000/mm3, Hb 11,7 g/dL, piastrine 205.000/mm3, azotemia 43 mg/dL, creatinina 0,92 mg/dL, Na 144 mEq/L, K 3,4 mEq/L,
+calcemia e fosfatemia nella norma, glicemia a digiuno 120 mg/dL.
+Qual è la causa più probabile della ipertensione arteriosa riscontrata?
+A: Sindrome di Cushing paraneoplastica
+B: Diabete mellito scompensato
+C: Ipotiroidismo
+D: Tumore secernente PTH-related Peptide (PTHrP)
+E: Sindrome di Lambert-Eaton
+Domanda 20: (codice domanda: ssm202110229804)
+Una donna di 25 anni che presenta un fenomeno di Raynaud esegue degli esami per uno screening per malattie autoimmuni. I
+risultati degli esami evidenziano la presenza di anticorpi anti-nucleo (ANA) a titolo 1:640.
+Quale dei seguenti pattern ANA si associa tipicamente a sclerosi sistemica variante cutanea limitata?
+A: Centromerico
+B: Omogeneo
+C: Granulare
+D: Nucleolare
+E: Membrana nucleare
+Domanda 21: (codice domanda: ssm202110229854)
+Un uomo di 82 anni si reca nell'ambulatorio "urgenze dermatologiche" per la comparsa da circa 2 settimane di bolle a tetto teso
+su cute eritemato-edematosa alla radice di entrambi gli arti inferiori e al tronco, accompagnata da prurito e bruciore, in assenza di
+evidenti fattori scatenanti quali traumatismi, ustioni o assunzione di farmaci.
+La diagnosi più probabile è:
+A: Pemfigoide bolloso
+B: Infezione da Herpes Zoster
+C: Pemfigo volgare
+D: Eczema
+E: Orticaria
+Domanda 22: (codice domanda: ssm202110229904)
+Una uomo di 60 anni, da circa 10 giorni, presenta una chiazza ovalare di circa 5 cm eritematosa con collaretto desquamativo
+periferico localizzata al tronco. Da due giorni comparsa di analoghe piccole chiazze eritematose sempre al tronco e alla radice
+degli arti. Si pone diagnosi di pitiriasi rosea.
+In base a tale diagnosi quale delle seguenti affermazioni è corretta?
+A: La remissione è spontanea
+B: Sono molto frequenti le recidive
+C: La terapia si basa sull'utilizzo di steroidi topici e derivati della Vitamina D o fototerapia
+D: La terapia si basa sull'utilizzo di antimicotici topici o sistemici
+E: Esistono evidenze circa l'associazione con la riattivazione di HHV-8
+Domanda 23: (codice domanda: ssm202110229954)
+Per astenia moderata un uomo di 44 anni si sottopone ad esami ematochimici che documentano i seguenti valori di emocromo:
+Leucociti 11.400/mm3 (di cui granulociti neutrofili 8900/mm3), emoglobina 11,7 g/dL, MCV 87fL; piastrine 690.000/mm3. I
+valori sono confermati in due esami successivi.
+Quale dei seguenti esami è opportuno effettuare:
+A: Ricerca delle mutazioni di JAK2V617F, CALR, MPL
+B: Ricerca del riarrangiamento PML/RARα
+C: Ricerca della mutazione di JAK2 esone 12
+D: Immunofenotipo linfocitario
+E: Ricerca della mutazione KITD816V
+Domanda 24: (codice domanda: ssm202110230004)
+L'acido all-trans retinoico e il triossido d'arsenico sono utilizzati per il trattamento di:
+A: Leucemia acuta promielocitica
+B: Linfoma di Hodgkin
+C: Linfoma non-Hodgkin anaplastico
+D: Leucemia mieloide cronica
+E: Leucemia linfatica cronica
+Domanda 25: (codice domanda: ssm202110230054)
+Un uomo di 46 anni, con una storia clinica negativa per patologie di rilievo, giunge in Pronto Soccorso per la recente comparsa di
+sudorazione notturna, febbre (con Tc>38,5°C) e dolore osseo diffuso (particolarmente intenso a livello della regione iliaca e delle
+coste, scarsamente responsivo ai FANS). All'emocromo si documenta: leucociti 3800/mm3, Hb 10,2 g/dL, PLT 73000/mm3. Tra
+gli esami ematochimici si nota LDH 740 UI/L. L'esame dello striscio ematico evidenzia blasti scarsamente differenziati. L'esame
+della biopsia osteomidollare conferma una massiva infiltrazione (>80%) di blasti scarsamente differenziati. All'immunofenotipo i
+blasti esprimono CD41 e CD61. E' presente un grado moderato di fibrosi midollare.
+Quale è la diagnosi più probabile?
+A: Leucemia acuta megacarioblastica
+B: Leucemia mieloide cronica
+C: Leucemia acuta promielocitica
+D: Sindrome mielodisplastica
+E: Linfoma non-Hodgkin aggressivo stadio IVB
+Domanda 26: (codice domanda: ssm202110230104)
+Un uomo di 46 anni si presenta dal medico lamentando episodi di cefalea associati a palpitazioni. Durante uno di questi episodi,
+riferisce di aver misurato la pressione arteriosa, trovandola elevata.
+Quali dei seguenti esami è più opportuno prescrivere per un approfondimento diagnostico?
+A: Metanefrine e catecolamine urinarie
+B: Testosterone, FSH, LH
+C: Cortisolo libero urinario, ACTH
+D: Prolattina
+E: Insulinemia
+Domanda 27: (codice domanda: ssm202110230154)
+Un uomo di 55 anni con diabete di tipo 2, sovrappeso (IMC 27,2 kg/m2), iperteso in trattamento con ramipril 10 mg/die, senza
+altre patologie note, finora ben controllato con la sola dieta e l'esercizio fisico, presenta i seguenti esami di controllo: emoglobina
+glicata 59 mmol/mol; creatinina 0,68 mg/dL; colesterolo totale 155 mg/dL; colesterolo HDL 62 mg/dL; trigliceridi 173 mg/dL;
+esame emocromocitometrico nella norma.
+Quale dei seguenti farmaci è preferibile utilizzare?
+A: Metformina
+B: Pioglitazone
+C: Glimepiride
+D: Insulina
+E: Nessuno, è preferibile proseguire con la sola terapia non farmacologica
+Domanda 28: (codice domanda: ssm202110230204)
+Un uomo di 36 anni si presenta in ambulatorio riferendo che da un anno e mezzo tenta di avere un figlio, non ottenendo risultati.
+Egli riferisce disfunzione erettile e ridotto desiderio sessuale. All'esame obiettivo si evidenzia: altezza 192 cm, peso 107 Kg
+(IMC 29 kg/m2), scarsa presenza di peli corporei, testicoli di consistenza aumentata e di dimensioni ridotte, distribuzione adiposa
+di tipo ginoide. L'uomo porta in visione uno spermiogramma, che mostra assenza di spermatozoi nell'eiaculato e un profilo
+ormonale che mostra un quadro di ipogonadismo ipergonadotropo.
+Questi dati clinici e laboratoristici portano a sospettare con maggiore probabilità una patologia genetica. Quale?
+A: Sindrome di Klinefelter
+B: Sindrome di Kallman
+C: Sindrome dell'X fragile
+D: Sindrome di Marfan
+E: Sindrome CHARGE
+Domanda 29: (codice domanda: ssm202110230254)
+Giunge all'attenzione del medico una donna di 60 anni affetta da cirrosi biliare primitiva. E' noto che i pazienti affetti da tale
+condizione, con il tempo, possono sviluppare un deficit delle vitamine liposolubili.
+Quale delle seguenti NON è una vitamina liposolubile?
+A: Vitamina C
+B: Vitamina D
+C: Vitamina K
+D: Vitamina E
+E: Vitamina A
+Domanda 30: (codice domanda: ssm202110230304)
+Un ragazzo di 15 anni, lamenta da circa 2 settimane, la comparsa di nausea e disfagia per cibi solidi associata a dolore toraco-
+addominale prevalentemente post-prandiale; in anamnesi viene riferita atopia con sporadiche riacutizzazioni asmatiche. A seguito
+di indicazioni del suo curante, egli assume un inibitore di pompa protonica (PPI) per 2 settimane, senza alcun beneficio. Effettua
+pertanto un esame endoscopico esofageo, che mostra a livello macroscopico la presenza di edema, anelli esofagei multipli
+concentrici (tracheizzazione esofagea), strie longitudinali ed essudati puntiformi.
+Quale delle seguenti patologie può essere più verosimilmente responsabile di tale quadro clinico-strumentale?
+A: Esofagite eosinofila
+B: Malattia da reflusso gastro-esofageo
+C: Esofagite da Candida
+D: Esofagite erpetica
+E: Esofagite associata a malattia di Crohn
+Domanda 31: (codice domanda: ssm202110230354)
+A una donna di 38 anni viene posta diagnosi di carcinoma del colon prossimale. In anamnesi riferisce pregresso carcinoma
+ovarico trattato con terapia chirurgica. L'anamnesi familiare è positiva per cancro del colon-retto (4 parenti affetti, di cui due, il
+fratello e una sua zia, diagnosticati in giovane età, 22 e 28 anni, rispettivamente); in considerazione dell'anamnesi clinica e
+familiare, ella riferisce di effettuare uno screening con cadenza annuale mediante colonscopia, la quale non ha mai evidenziato la
+presenza di polipi del grande intestino.
+Quale sindrome eredo-familiare deve essere dapprima sospettata?
+A: Sindrome di Lynch
+B: Poliposi adenomatosa familiare (FAP)
+C: Sindrome di Gardner
+D: Sindrome di Turcot
+E: Sindrome di Birt-Hogg-Dubé
+Domanda 32: (codice domanda: ssm202110230404)
+Un uomo di 55 anni viene valutato per una stipsi cronica.
+Tutti i seguenti sono predittori di un'origine organica della stipsi, TRANNE uno. Quale?
+A: Scomparsa del dolore dopo la defecazione
+B: Febbre
+C: Anoressia
+D: Ematochezia
+E: Dolore notturno
+Domanda 33: (codice domanda: ssm202110230454)
+Una donna di 76 anni, con pregressa tiroidite di Hashimoto e nota insufficienza mitralica moderata, asintomatica, si reca in visita
+cardiologica di controllo. L'elettrocardiogramma è il seguente:
+[IMAGE]
+Qual è la diagnosi più probabile?
+A: Fibrillazione atriale
+B: Flutter atriale tipico
+C: Tachicardia ventricolare sostenuta
+D: Blocco atrio-ventricolare di II grado tipo Mobitz 1
+E: Segni di ischemia miocardica posteriore
+Domanda 34: (codice domanda: ssm202110230504)
+Quale di questi NON è un effetto collaterale frequente dei diuretici tiazidici:
+A: Ipernatriemia
+B: Iperglicemia
+C: Iponatriemia
+D: Iperuricemia
+E: Ipercalcemia
+Domanda 35: (codice domanda: ssm202110230554)
+Un uomo di 36 anni, fumatore, con habitus longilineo, viene portato in Pronto Soccorso per dolore acuto lacerante in sede
+toracica e interscapolare insorto improvvisamente durante una partita di basket. Pressione arteriosa 160/90mmHg, frequenza
+cardiaca 100 bpm, saturazione di ossigeno 98%.
+Quale tra le seguenti è la diagnosi più probabile?
+A: Dissecazione aortica acuta
+B: Fibrillazione ventricolare
+C: Fibrillazione atriale
+D: Colecistite acuta
+E: Edema polmonare acuto
+Domanda 36: (codice domanda: ssm202110230604)
+Quale di questi farmaci ha dimostrato di ridurre il tasso di recidive dopo un evento di pericardite acuta?
+A: Colchicina
+B: Ibuprofene
+C: Furosemide
+D: Clorochina
+E: Paracetamolo
+Domanda 37: (codice domanda: ssm202110230654)
+Uomo di 60 anni, iperteso, dislipidemico, presenta dolore toracico, sudorazione profusa e costrizione al giugulo. Pressione
+arteriosa 150/90 mmHg, saturazione di ossigeno 97%. L'elettrocardiogramma è il seguente:
+[IMAGE]
+In relazione al sospetto clinico, qual è il prossimo step diagnostico-terapeutico?
+A: Coronarografia in emergenza (<2h)
+B: Coronarografia urgente (<24h)
+C: Curva del dosaggio della troponina cardiaca
+D: Angio-TC del torace con mezzo di contrasto con sequenze dedicate alle coronarie
+E: Dosaggio degli indici di flogosi, antigeni virali e pannello anticorpale completo
+Domanda 38: (codice domanda: ssm202110230704)
+Quale di questi NON è un comune effetto collaterale degli ACE-inibitori:
+A: Fenomeno di Raynaud
+B: Tosse
+C: Iperkaliemia
+D: Incremento della creatininemia
+E: Angioedema
+Domanda 39: (codice domanda: ssm202110230754)
+Una donna di 38 anni, apparentemente sana, dopo un viaggio aereo Hong Kong - Roma in classe economica, all'arrivo in
+aeroporto sviluppa sincope seguita da dispnea con riscontro obiettivo di ipotensione. Portata subito al Pronto Soccorso
+dell'aeroporto, l'elettrocardiogramma mostra tachicardia sinusale, BBDx incompleto con onde T precordiali negative.
+Qual è la diagnosi più probabile?
+A: Embolia polmonare acuta da trombosi venosa profonda
+B: Tachicardia ventricolare da cardiomiopatia aritmogena del ventricolo destro
+C: Miocardite acuta virale con tachicardia ventricolare sostenuta
+D: Labirintite acuta con tachicardia atriale ectopica
+E: Sincope vaso-vagale in gravidanza
+Domanda 40: (codice domanda: ssm202110230804)
+Uomo di 20 anni di età mai fumatore presenta dispnea e respiro sibilante insorti acutamente in pieno benessere dopo attività
+fisica intensa. Quale tra le seguenti condizioni cliniche è la più probabile?
+A: Riacutizzazione asmatica da sforzo
+B: Embolia polmonare acuta
+C: Polmonite acquisita in comunità
+D: Pneumotorace catameniale
+E: Edema polmonare acuto cardiogeno
+Domanda 41: (codice domanda: ssm202110230854)
+Viene eseguita a scopo diagnostico una toracentesi su un versamento pleurico monolaterale. L'analisi di laboratorio del liquido
+pleurico identifica un essudato, con > 80% di linfociti tra tutte le cellule, con una normale concentrazione di NT-proBNP ed
+assenza di eosinofili.
+Tra le seguenti qual è la causa più probabile di questo versamento pleurico:
+A: Pleurite tubercolare
+B: Scompenso cardiaco cronico
+C: Cirrosi epatica
+D: Sindrome nefrosica
+E: Emotorace
+Domanda 42: (codice domanda: ssm202110230904)
+A un uomo di 74 anni viene fatta diagnosi di polmonite acquisita in comunità. Sulla base del punteggio prognostico CURB-65 il
+medico di Pronto Soccorso decide, dopo aver impostato un'adeguata terapia antibiotica empirica, di dimetterlo e trattarlo a
+domicilio.
+L'acronimo inglese CURB-65 indica:
+A: confusione mentale - azoto ureico - frequenza respiratoria - pressione arteriosa sistemica - età maggiore o uguale a
+65 anni
+B: cefalea -azoto ureico - frequenza respiratoria - peritonismo - età maggiore o uguale a 65 anni
+C: cefalea - azoto ureico - rabdomiolisi - pressione arteriosa - età maggiore o uguale a 65 anni
+D: confusione mentale - azoto ureico - reazione orticarioide - broncocostrizione - età minore o uguale a 65 anni
+E: cefalea - azoto ureico - frequenza respiratoria - broncocostrizione - età minore o uguale a 65 anni
+Domanda 43: (codice domanda: ssm202110230954)
+Un uomo di 46 anni rientra da un breve viaggio di lavoro a Dakar in Senegal. Riferisce di aver alloggiato in un albergo di lusso,
+effettuando spostamenti in taxi da e per l'aeroporto internazionale. Dopo 10 giorni dal rientro in Italia compaiono dolori
+muscoloscheletrici, modesta tosse secca e febbre fino a 38°C. Egli decide spontaneamente di assumere amoxicillina/acido
+clavulanico e paracetamolo che aveva a casa con i quali avverte miglioramento clinico e risulta apiretico a distanza di 6 ore
+dall'assunzione dei due farmaci. Due giorni dopo l'inizio del trattamento si rende conto di aver terminato amoxicillina/acido
+clavulanico e decide di contattare il proprio medico.
+Cosa dovrebbe fare il medico in via prioritaria?
+A: il medico, raccolta l'anamnesi, dovrebbe inviarlo a eseguire urgentemente striscio sottile e goccia spessa per
+malaria
+B: il medico, raccolta l'anamnesi, dovrebbe visitarlo per confermare l'indicazione ad amoxicillina/acido clavulanico
+ed eventualmente modificargli la terapia antibiotica
+C: il medico, raccolta l'anamnesi e visto il miglioramento clinico, dovrebbe confermare la terapia in atto e rivalutarlo
+a 24 ore
+D: il medico, raccolta l'anamnesi, dovrebbe consigliare un test sierologico urgente per dengue
+E: il medico dovrebbe chiedergli se ha assunto profilassi antimalarica e, solo se non l'avesse assunta, dovrebbe
+inviarlo ad eseguire urgentemente striscio sottile e goccia spessa per malaria
+Domanda 44: (codice domanda: ssm202110231004)
+Si decide di somministrare a un paziente "a rischio" una profilassi pre-esposizione (PrEP) per prevenire l'infezione da HIV.
+Quale tra i seguenti farmaci (o combinazione di farmaci) è raccomandato?
+A: Tenofovir / Emtricitabina
+B: Lamivudina / Abacavir
+C: Zidovudina / Lamivudina
+D: Zidovudina / Lamivudina / Abacavir
+E: Raltegravir
+Domanda 45: (codice domanda: ssm202110231054)
+Ragazza di 16 anni, da circa 1 settimana presenta rialzo termico ad andamento remittente associato ad astenia, inappetenza,
+vomito e faringodinia. Giunge in Pronto Soccorso per contrazione della diuresi; agli esami urgenti riscontro di insufficienza
+renale (creatininemia 1,6 mg/dL) con esame urine caratterizzato da macroematuria, cilindri eritrocitari e proteinuria.
+Fra gli altri esami si segnala urea 78 mg/dL, potassiemia 4,5 mEq/L, bicarbonati venosi 25 mEq/L, emoglobina 11,6 g/dL, globuli
+bianchi 8.000/mm3.
+All'ingresso in reparto è in buone condizioni generali, di rilievo solo ipertrofia tonsillare. All'ecografia addome i reni risultano
+globosi, di dimensioni nei limiti con spessore corticale conservato ma lievemente iperecogeno.
+Quale diagnosi è più probabile?
+A: Glomerulonefrite ad IgA
+B: Rottura spontanea del rene
+C: Nefrite interstiziale immuno-allergica
+D: Cistite emorragica
+E: Pielonefrite acuta
+Domanda 46: (codice domanda: ssm202110231104)
+Una donna di 30 anni si presenta in Pronto Soccorso in seguito al riscontro, da qualche giorno, di iperpiressia con brividi
+scuotenti associata a fortissimo dolore in zona lombare destra. Il dolore risulta non responsivo alle comuni terapie
+antiinfiammatorie, e negli ultimi giorni ha riferito anche la comparsa di disuria e stranguria.
+In Pronto Soccorso si presenta vigile, collaborante e orientata, eupnoica. PA 126/67 mmHg, FC 90 bpm. temperatura corporea
+38,5 °C. All'esame obiettivo si rileva addome dolente alla palpazione su tutti i quadranti, segno di Blumberg debolmente positivo,
+segno di Giordano positivo a destra. Agli esami ematochimici: creatininemia 0,77 mg/dL, urea 25 mg/dL, proteina C reattiva 9,85
+mg/dL, GB 12.910/mm3, Hb 12,7 g/dL, transaminasi nella norma. Allo stick urine: sangue ++, proteine ++, leucociti +++.
+L'ecografia renale esclude idronefrosi mono- o bilaterale delle vie urinarie, mentre all'ecocolorDoppler i reni risultano ben perfusi
+con indici di resistenza nella norma.
+Quale diagnosi è la più probabile?
+A: Pielonefrite acuta
+B: Infarto renale bilaterale da ostruzione acuta delle arterie renali
+C: Insufficienza renale acuta per cause pre-renali (emodinamiche)
+D: Insufficienza renale cronica
+E: Nefropatia ostruttiva
+Domanda 47: (codice domanda: ssm202110231154)
+Un uomo di 64 anni giunge all'attenzione medica riferendo comparsa da circa 2 settimane di dolore e rigidità ai cingoli pelvico e
+scapolare. Si pone sospetto di polimialgia reumatica.
+Quale dei seguenti riscontri agli esami ematochimici e sierologici NON si osserva mai nei soggetti affetti da polimialgia
+reumatica?
+A: Consumo delle frazioni C3 e C4 del complemento
+B: Normalità degli enzimi di danno muscolare
+C: Elevazione velocità di eritrosedimentazione (VES)
+D: Anemia normocromica
+E: Negatività anticorpi anti-nucleo (ANA)
+Domanda 48: (codice domanda: ssm202110231204)
+Un uomo di 27 anni giunge all'attenzione del medico presentando da circa 6 mesi rachialgia infiammatoria lombare e dolore
+alternante ai glutei. Agli esami ematici vi è una modesta elevazione di VES e PCR. Una RM mostra un quadro di sacroileite. Si
+pone il sospetto di spondilite anchilosante.
+Quale delle seguenti varianti dell'HLA si associa a tale patologia?
+A: HLA-B27
+B: HLA-B51
+C: HLA-B31
+D: HLA-B05
+E: HLA-B48
+Domanda 49: (codice domanda: ssm202110231254)
+Una donna di 70 anni si presenta in ambulatorio accompagnata dal marito. Il marito racconta che la moglie da due anni manifesta
+aggressività, disinibizione, disturbo di attenzione. Ha perso progressivamente interesse per la cura della persona e dell'igiene
+personale. Il fratello maggiore e la madre hanno presentato un quadro clinico simile in età presenile. Quale delle seguenti ipotesi
+diagnostiche può essere suggerita in prima istanza dall'anamnesi?
+A: Demenza frontotemporale, variante frontale
+B: Malattia di Alzheimer
+C: Demenza a corpi di Lewy
+D: Afasia primaria progressiva
+E: Degenerazione corticobasale
+Domanda 50: (codice domanda: ssm202110231304)
+Una donna di 30 anni si presenta in ambulatorio riferendo la comparsa progressiva di diplopia, particolarmente invalidante alla
+sera. Talvolta lamenta anche difficoltà nella masticazione, che sente "faticosa". Ha effettuato una TC del torace con mezzo di
+contrasto che ha evidenziato la presenza di un timoma. Quale tra le seguenti combinazioni di diagnosi/terapia di prima scelta è la
+più corretta in relazione alla storia della donna?
+A: Miastenia gravis, anticolinesterasici per os
+B: Sindrome di Lambert-Eaton, cortisonici ad alte dosi
+C: Miastenia gravis, cortisonici ad alte dosi
+D: Sindrome di Lambert-Eaton, anticolinesterasici per i.m.
+E: Miastenia gravis, Ig per e.v.
+Domanda 51: (codice domanda: ssm202110231354)
+Un uomo di 64 anni viene accompagnato dai familiari in ambulatorio di neurologia a seguito dello sviluppo di una sintomatologia
+evoluta in circa 2 mesi e caratterizzata da incoercibile stato di ansia e depressione, deficit mnesici, alterazioni comportamentali
+ed allucinazioni. Dalla raccolta anamnestica si evince che egli nei 6 mesi precedenti è stato sottoposto a cicli di chemioterapia e
+radioterapia dopo una diagnosi di microcitoma polmonare. All'esame obiettivo neurologico si evidenziano deficit di memoria di
+fissazione, atteggiamento fatuo, disinibizione. Non si riscontrano ulteriori grossolane alterazioni a carico della forza, della
+sensibilità e della coordinazione. L'uomo è pertanto ricoverato in clinica neurologica, dove è sottoposto a diversi accertamenti.
+L'esame del liquor cefalorachidiano dimostra la presenza di IgG policlonali (anti-Hu). La RM encefalo mostra iperintensità di
+segnale T2/FLAIR a livello temporo-mesiale e ippocampale bilateralmente.
+Sulla base dei dati clinici e dei riscontri laboratoristico-strumentali, qual è la diagnosi più probabile?
+A: Encefalite limbica paraneoplastica
+B: Encefalopatia post-attinica
+C: Sindrome di Lambert-Eaton
+D: Sindrome di Wernicke-Korsakoff
+E: Malattia di Alzheimer
+Domanda 52: (codice domanda: ssm202110231404)
+Un bambino di 8 anni con sviluppo cognitivo apparentemente normale presenta episodi pluriquotidiani di incantamento, con
+arresto della attività in corso e lieve fremito palpebrale, di circa 5-10 secondi di durata. Se stimolato durante un episodio non
+reagisce e non risponde. Gli insegnanti segnalano fasi di blocco seguite da ripresa delle attività dal punto in cui erano state
+sospese, senza apparente consapevolezza. Se il bambino sta scrivendo sotto dettatura, si arresta e perde qualche parola. Se è in
+piedi non presenta variazioni posturali.
+Qual è l'ipotesi diagnostica più probabile?
+A: Epilessia generalizzata non convulsiva
+B: Un disturbo dell'attenzione
+C: Un disturbo di apprendimento
+D: Una narcolessia
+E: Un'agnosia visuospaziale
+Domanda 53: (codice domanda: ssm202110231454)
+Un uomo di 25 anni riferisce umore depresso, riduzione degli interessi, riduzione dell'energia, sensi di colpa, insonnia, difficoltà
+di concentrazione da più di un mese. Due anni prima, aveva avuto un periodo caratterizzato da euforia, accelerazione del
+pensiero, ridotto bisogno di sonno, distraibilità, tendenza a effettuare spese incontrollate.
+Qual è la diagnosi più probabile?
+A: Disturbo bipolare
+B: Disturbo depressivo
+C: Sindrome post-traumatica da stress
+D: Disturbo distimico
+E: Disturbo d'ansia generalizzato
+Domanda 54: (codice domanda: ssm202110231504)
+Giunge a visita specialistica, accompagnato dalla madre, un ragazzo di 20 anni che appare distratto, sciatto e presenta un eloquio
+poco informativo; riferisce risveglio precoce la mattina. Il ragazzo frequenta l'università ma è diminuito il suo interesse e il suo
+rendimento, riferisce inoltre astenia e calo della concentrazione. La sintomatologia sarebbe presente da circa 3 mesi.
+Qual è la diagnosi più probabile?
+A: Disturbo depressivo
+B: Disturbo d'ansia generalizzata
+C: Disturbo fobico
+D: Disturbo ossessivo compulsivo
+E: Disturbo schizofreniforme
+Domanda 55: (codice domanda: ssm202110231554)
+L'iperplasia surrenalica congenita classica da deficit di 21-idrossilasi si caratterizza per l'accumulo di quale dei seguenti ormoni:
+A: 17-idrossi-progesterone (17-OHP)
+B: Estradiolo
+C: Aldosterone
+D: Tiroxina
+E: Cortisolo
+Domanda 56: (codice domanda: ssm202110231604)
+Quale dei seguenti dati clinici NON è un criterio per formulare la diagnosi di linfoistiocitosi emofagocitica:
+A: Aumento della proteina C-reattiva
+B: Febbre
+C: Splenomegalia
+D: Emofagocitosi midollare
+E: Ipertrigliceridemia
+Domanda 57: (codice domanda: ssm202110231654)
+Il sierogruppo di Neisseria meningitidis più frequentemente responsabile di malattia meningococcica invasiva nel primo anno di
+vita in Italia, negli ultimi anni (secondo il report epidemiologico sulle malattie batteriche invasive 2019 dell'Istituto Superiore di
+Sanità) è il:
+A: B
+B: Non tipizzabile
+C: A
+D: X
+E: Y
+Domanda 58: (codice domanda: ssm202110231704)
+Quale di queste caratteristiche NON è tipica di un'invaginazione intestinale nel bambino?
+A: Immagine della "doppia bolla" all'RX dell'addome
+B: Crisi di pianto inconsolabile
+C: Feci a "gelatina di ribes"
+D: Immagine "a coccarda" all'ecografia dell'addome
+E: Massa addominale palpabile
+Domanda 59: (codice domanda: ssm202110231754)
+Quale delle seguenti affermazioni riguardanti l'epiglottite acuta nel bambino è errata:
+A: E' caratterizzata tipicamente da tosse abbaiante
+B: Si tratta di un'emergenza medica
+C: E' indicata l'immediata ispezione del cavo oro-faringeo
+D: Può necessitare di supporto respiratorio
+E: L'eziologia è prevalentemente batterica
+Domanda 60: (codice domanda: ssm202110231804)
+Andrea, 4 anni, presenta febbre da 4 giorni, rash maculo-papulare localizzato al tronco, lingua a fragola, adenopatie
+laterocervicali bilaterali, edema delle estremità, iperemia congiuntivale.
+Quale è la diagnosi più probabile?
+A: Malattia di Kawasaki
+B: Morbillo
+C: Scarlattina
+D: Rosolia
+E: Sindrome di Stevens-Johnson
+Domanda 61: (codice domanda: ssm202110231854)
+Quale tra i seguenti NON è un segno clinico di ipotiroidismo nei primi giorni di vita?
+A: Diarrea
+B: Ittero protratto
+C: Pianto rauco
+D: Ipotonia
+E: Distensione addominale
+Domanda 62: (codice domanda: ssm202110231904)
+Una bambina di 4 anni viene condotta in Pronto Soccorso per febbre, dolore addominale, vomito e diarrea ematica. Dopo 24 ore
+dal ricovero, la piccola sviluppa macroematuria e oliguria.
+Quale dei seguenti dati di laboratorio NON avvalora il sospetto di sindrome emolitico-uremica?
+A: Aptoglobina normale
+B: Anemia
+C: LDH elevata
+D: Piastrinopenia
+E: Schistociti allo striscio periferico
+Domanda 63: (codice domanda: ssm202110231954)
+Un uomo di 44 anni, senza precedente storia clinica di rilievo, a parte una stitichezza per cui assume cronicamente lassativi
+osmotici, si presenta al Pronto Soccorso con dolore in fossa iliaca sinistra. All'esame obiettivo è presente dolorabilità in fossa
+iliaca sinistra. Gli esami del sangue sono nella norma. Una TC addome con mezzo di contrasto dimostra una immagine riferibile
+ad un ascesso diverticolare del sigma di 7 cm in sede pelvica, non aria libera né versamento intra-addominale.
+Qual è la gestione migliore di questo caso?
+A: Ricovero per effettuare terapia immediata con antibiotici a largo spettro, tentativo di drenaggio percutaneo
+dell'ascesso e follow-up clinico-strumentale mediante nuova TC
+B: Terapia immediata con antibiotici per anaerobi (es. metronidazolo) per via endovenosa e osservazione clinica
+ospedaliera
+C: Dimissione con terapia con antibiotici a largo spettro per os e rivalutazione ambulatoriale
+D: Intervento chirurgico d'urgenza di resezione del sigma con confezionamento di colostomia terminale (intervento
+di Hartmann)
+E: Immediata colonscopia per escludere una patologia neoplastica (cosiddetto "cancro-ascesso")
+Domanda 64: (codice domanda: ssm202110232004)
+Qual è la definizione esatta di ematochezia?
+A: Emissione di feci verniciate di sangue o commiste ad esso
+B: Gemizio di sangue spontaneo dall'orifizio anale
+C: Presenza di sangue occulto nelle feci
+D: Diarrea maleodorante dovuta a sangue digerito nelle feci
+E: Emissione di sangue digerito
+Domanda 65: (codice domanda: ssm202110232054)
+L'inquadramento diagnostico di un uomo di 71 anni affetto da carcinoma del retto medio permette di effettuare la seguente
+stadiazione: cT2N1M0.
+A quale diffusione per esteso corrisponde tale inquadramento e qual è la scelta terapeutica più appropriata?
+A: Diffusione locale fino alla tonaca muscolare propria e fino a 3 linfonodi. Chemio-radioterapia neo-adiuvante
+seguita da chirurgia radicale
+B: Diffusione locale al mesoretto e fino a 3 linfonodi. Chirurgia radicale
+C: Diffusione oltre la tonaca muscolare propria e fino a 3 linfonodi. Chemio-radioterapia esclusiva
+D: Diffusione locale fino alla sottomucosa e fino a 3 linfonodi. Chirurgia radicale
+E: Diffusione locale fino alla sottomucosa e di 1 linfonodo. Chirurgia trans-anale
+Domanda 66: (codice domanda: ssm202110232104)
+Quale tra le seguenti affermazioni sul tumore del colon destro è corretta:
+A: E' un tumore più anemizzante e meno occludente rispetto al tumore del colon sinistro
+B: E' un tumore più spesso giovanile
+C: Esiste sempre indicazione alla chemioterapia neo-adiuvante
+D: La presenza di N+ alle indagini pre-operatorie indica la necessità di radiochemioterapia
+E: In caso di occlusione da tumore del cieco vi è sempre indicazione a stenting endoscopico
+Domanda 67: (codice domanda: ssm202110232154)
+Un uomo di 65 anni sottoposto di recente a gastro-resezione per ulcera inveterata, con ricostruzione secondo Billroth-2, presenta
+episodi pre-sincopali o sincopali post-prandiali.
+A quale tra le seguenti complicanze di questo tipo di chirurgia, è più frequentemente ascrivibile la sintomatologia descritta?
+A: La dumping syndrome precoce
+B: La sindrome dell'ansa afferente
+C: La gastrite acuta sul moncone
+D: La gastrite alcalina
+E: La sindrome dell'ansa alla Roux
+Domanda 68: (codice domanda: ssm202110232204)
+La disfagia paradossa in fase iniziale è:
+A: la difficoltà a deglutire i liquidi, ma non i solidi
+B: la difficoltà a deglutire i solidi, ma non i liquidi
+C: una disfagia che compare a paziente supino
+D: una disfagia per i cibi caldi
+E: una disfagia per i cibi freddi
+Domanda 69: (codice domanda: ssm202110232254)
+Un uomo di 32 anni lamenta, da alcune settimane, dolore anale violento post-defecatorio.
+Qual è la diagnosi più probabile?
+A: Ragade anale
+B: Rettocolite ulcerosa
+C: Emorroidi di II grado non trombizzate
+D: Emorroidi di IV grado non trombizzate
+E: Prolasso ano-rettale
+Domanda 70: (codice domanda: ssm202110232304)
+Un uomo di 75 anni è affetto da neoplasia del colon destro e deve essere sottoposto a intervento chirurgico. L'intervento di
+emicolectomia destra per carcinoma del colon ascendente, deve essere associato all'asportazione di linfonodi.
+Secondo le vigenti linee guida, esiste un numero minimo di linfonodi da asportare?
+A: Sì, almeno 12
+B: No, dipende dalle dimensioni del tumore
+C: Sì, almeno 20
+D: Sì, almeno 8
+E: No, dipende dal tipo di accesso, laparoscopico o laparotomico
+Domanda 71: (codice domanda: ssm202110232354)
+Un uomo di 45 anni viene sottoposto a intervento chirurgico di Milligan-Morgan per emorroidi di IV grado. Dopo 40 giorni
+lamenta difficoltà alla defecazione e la visita proctologica dimostra un'iniziale stenosi anale.
+Com'è più opportuno trattare questo caso?
+A: Dilatazioni anali domiciliari con dilatatori di calibro crescente
+B: Attesa con applicazioni di creme a base di cortisone
+C: Reintervento chirurgico di anoplastica
+D: Intervento chirurgico di sfinterotomia laterale sinistra
+E: Applicazione di creme a base di trinitrato di glicerina e anestetici
+Domanda 72: (codice domanda: ssm202110232404)
+Un uomo deve essere sottoposto a ernioplastica femorale sinistra. Nell'anatomia normale del triangolo femorale, andando da
+laterale a mediale, che sequenza di strutture si incontra?
+A: Nervo - arteria - vena - linfonodo del Cloquet
+B: Arteria - vena - nervo - linfonodo del Cloquet
+C: Vena - arteria - nervo - linfonodo del Cloquet
+D: Nervo - linfonodo del Cloquet - arteria - vena
+E: Linfonodo del Cloquet - nervo - arteria - vena
+Domanda 73: (codice domanda: ssm202110232454)
+Un neonato viene trasferito in terapia intensiva neonatale per ritardata emissione di meconio, non ancora avvenuta dopo 72 ore, e
+vomito biliare. La radiografia dell'addome mostra un colon prossimale dilatato. Viene dunque eseguita una biopsia della mucosa
+rettale.
+Cosa evidenzia la biopsia in caso di malattia di Hirschsprung?
+A: Assenza di cellule gangliari
+B: Malformazione vascolare mucosa-sottomucosa
+C: Accumulo di linfociti intraepiteliali
+D: Criptite
+E: Iperplasia epiteliale
+Domanda 74: (codice domanda: ssm202110232504)
+Un uomo viene portato in Pronto Soccorso per estese ustioni di 2° e 3° grado.
+Secondo la regola del 9 di Wallace, a quale superficie di cute ustionata corrisponde un arto superiore?
+A: 9%
+B: 18%
+C: 3%
+D: 20%
+E: 5%
+Domanda 75: (codice domanda: ssm202110232554)
+La causa più probabile di sanguinamento uterino anomalo in età adolescenziale è:
+A: Sanguinamento disfunzionale da mancata ovulazione
+B: Tumori endometriali
+C: Difetti dell'emostasi
+D: Polipo endometriale
+E: Mioma sottomucoso
+Domanda 76: (codice domanda: ssm202110232604)
+La sintomatologia più tipica e frequente dell'endometriosi pelvica è composta da:
+A: Dismenorrea, dispareunia, sterilità
+B: Sterilità, dolore, febbre
+C: Dolore toracico, cefalea, dispareunia
+D: Dismenorrea, sanguinamenti uterini anomali, emottisi
+E: Sanguinamenti uterini anomali, prurito vulvare
+Domanda 77: (codice domanda: ssm202110232654)
+Una donna di 27 anni, con storia di poliabortività, con pregressa appendicectomia in età adolescenziale, si presenta al Pronto
+Soccorso con temperatura corporea 38,3°C, dolore pelvico, leucocitosi (GB 18.000/mm3) e test di gravidanza negativo.
+L'ipotesi diagnostica più probabile è:
+A: Malattia infiammatoria pelvica in fase acuta
+B: Recidiva di appendicite acuta
+C: Gravidanza extrauterina
+D: Endometriosi
+E: Cistite acuta
+Domanda 78: (codice domanda: ssm202110232704)
+Una donna di 27 anni esegue pap-test di screening e riceve un risultato di H-SIL (Lesione Squamosa Intraepiteliale di Alto
+Grado) secondo "Bethesda System".
+L'approfondimento corretto da eseguire per dimostrare l'eventuale presenza di una lesione neoplastica della cervice uterina è:
+A: Colposcopia con biopsia mirata
+B: Ecografia trans-vaginale
+C: HPV-test
+D: Isteroscopia
+E: Laparoscopia diagnostica
+Domanda 79: (codice domanda: ssm202110232754)
+Secondigravida nullipara con precedente interruzione volontaria di gravidanza, utilizzatrice di dispositivo intrauterino (IUD) a
+scopo contraccettivo da oltre 12 mesi, giunge al Pronto Soccorso per dolore pelvico ingravescente insorto nelle ultime ore,
+metrorragia, episodio lipotimico con instabilità dei parametri emodinamici. Dosaggio ematico di Beta HCG: 2400 mUI/mL.
+Poiché la diagnosi più probabile è quella di gravidanza extra-uterina, qual è l'atteggiamento terapeutico più appropriato?
+A: Stabilizzazione dei parametri emodinamici e laparoscopia in regime di urgenza
+B: Taglio cesareo
+C: Trattamento antibiotico a largo spettro
+D: Atteggiamento conservativo mediante follow-up clinico, laboratoristico e strumentale in regime di ricovero
+ospedaliero
+E: Atteggiamento conservativo mediante impiego di Metotrexate i.m. e follow-up
+Domanda 80: (codice domanda: ssm202110232804)
+Una primigravida riceve diagnosi di gravidanza gemellare a 11 settimane di gestazione; all'ecografia di secondo livello, effettuata
+per valutare la corionicità, non viene evidenziata alcuna membrana divisoria tra i due feti. Quale di queste affermazioni è
+corretta?
+A: Si tratta di una gravidanza monozigotica
+B: E' probabile che un feto sia femmina e l'altro maschio
+C: Si tratta probabilmente di gemelli dizigoti
+D: E' probabile che ci siano due placente separate
+E: Siamo in un'epoca troppo precoce, la valutazione ecografica è inappropriata
+Domanda 81: (codice domanda: ssm202110232854)
+Per quale delle seguenti sedi di carcinoma esiste attualmente un vaccino contro l'agente eziologico principale, in grado di
+prevenire oltre il 90% dei casi, se effettuato prima dell'inizio dell'attività sessuale?
+A: Cervice
+B: Ovaio
+C: Endometrio
+D: Mammella
+E: Salpingi
+Domanda 82: (codice domanda: ssm202110232904)
+Una ragazza di 22 anni presenta un'ulcera non dolente localizzata al grande labbro destro insorta qualche giorno prima.
+Clinicamente, qual è la diagnosi più probabile?
+A: Sifiloma primario
+B: Linfogranuloma venereo
+C: Carcinoma vulvare
+D: Herpes genitale
+E: Lichen
+Domanda 83: (codice domanda: ssm202110232954)
+La classificazione di Neer è basata su tutte le seguenti strutture anatomiche della spalla ECCETTO una. Quale?
+A: Glena
+B: Trochite
+C: Testa omerale
+D: Trochine
+E: Metafisi prossimale dell'omero
+Domanda 84: (codice domanda: ssm202110233004)
+Quale segmento scheletrico interessa la frattura di Hoffa:
+A: Femore
+B: Tibia
+C: Omero
+D: Radio
+E: Ulna
+Domanda 85: (codice domanda: ssm202110233054)
+Un ragazzo di 13 anni giunge all'attenzione medica lamentando da alcune settimane dolore al ginocchio destro. All'esame
+obiettivo sono presenti tumefazione e dolorabilità in corrispondenza dell'apofisi tibiale anteriore a livello dell'inserzione del
+tendine rotuleo. Il quadro clinico anamnestico del ragazzo orienta la diagnosi verso:
+A: Morbo di Osgood-Schlatter
+B: Malattia di Legg-Calvé-Perthes
+C: Morbo di Köhler II
+D: Morbo di Kienböck
+E: Malattia di Scheuermann
+Domanda 86: (codice domanda: ssm202110233104)
+Una donna di 64 anni riferisce dolore e riduzione dei movimenti della metatarso-falangea del 1° raggio. All'ispezione non si
+evidenziano alterazioni locali, mentre l'esame radiografico mostra segni di artrosi della prima articolazione metatarso-falangea.
+L'angolo tra il 1° ed il 2° metatarso misura 7 gradi e l'angolo di valgismo dell'alluce misura 12 gradi. Tale quadro clinico è
+compatibile con:
+A: Alluce rigido
+B: Dito a martello
+C: Artrite settica
+D: Alluce valgo
+E: Malattia di Freiberg
+Domanda 87: (codice domanda: ssm202110233154)
+Un uomo di 38 anni durante una partita di calcetto avverte comparsa di dolore e impotenza funzionale all'arto inferiore destro.
+Dopo esame clinico, viene posto il sospetto di rottura sottocutanea del tendine d'Achille. Quale dei seguenti test/segni risulta
+fondamentale per porre tale sospetto diagnostico?
+A: Segno di Thompson
+B: Test di Jobe
+C: Test di Lachman
+D: Segno di Lasègue
+E: Test di Watson
+Domanda 88: (codice domanda: ssm202110233204)
+Una donna di 36 anni affetta da sclerosi multipla, riferisce recente comparsa di minzione impellente e incontinenza urinaria da
+urgenza.
+Quale tra le seguenti classi di farmaci potrebbe essere utile per il trattamento di tale problematica:
+A: Antimuscarinici
+B: Calcioantagonisti
+C: Betabloccanti
+D: Antagonisti alfa-adrenergici
+E: Benzodiazepine
+Domanda 89: (codice domanda: ssm202110233254)
+Un uomo di 64 anni riferisce che da circa 6 mesi sono comparsi disturbi minzionali. Il valore del PSA risulta 8,4 ng/mL, con
+rapporto libero/totale del 10%. All'esplorazione rettale si apprezza un aumento di consistenza della prostata. Quale accertamento
+diagnostico andrebbe richiesto prima di un'eventuale biopsia prostatica?
+A: Risonanza magnetica multiparametrica
+B: URO-TC
+C: Uroflussometria
+D: Cistoscopia
+E: Ecografia dell'apparato urinario
+Domanda 90: (codice domanda: ssm202110233304)
+Un uomo di 26 anni giunge in Pronto Soccorso lamentando senso di peso sovrapubico, febbre elevata, disuria e stranguria. Agli
+esami ematochimici: GB 18.600/mm3, Hb 15,5 g/dL, proteina C reattiva 35 mg/L, PSA 6,5 ng/mL. Allo stick urine: globuli
+bianchi +++, globuli rossi ++, proteine ++.
+In base ai segni clinici e biochimici, quale diagnosi è maggiormente plausibile tra le seguenti?
+A: Prostatite acuta
+B: Pielonefrite acuta
+C: Colica renale
+D: Neoplasia prostatica
+E: Neoplasia vescicale
+Domanda 91: (codice domanda: ssm202110233354)
+Una donna di 38 anni si presenta presso l'ambulatorio del neurochirurgo. Porta in visione una RM lombo-sacrale, eseguita per la
+comparsa, da qualche settimana, di dolore intenso all'arto inferiore sinistro (più precisamente lungo la superficie laterale della
+coscia e della gamba, sulla superficie dorsale del piede e del primo dito). L'esame obiettivo evidenzia: deficit della flessione
+dorsale del piede sinistro (grado F4), segno di Lasègue debolmente positivo a sinistra, parestesie lungo la superficie laterale della
+coscia e della gamba sinistra. Che cosa ci si aspetta di trovare alla RM lombo-sacrale?
+A: Ernia del disco L4-L5 preforaminale sinistra
+B: Ernia del disco L3-L4 preforaminale sinistra
+C: Ernia del disco L2-L3 preforaminale destra
+D: Ernia del disco L5-S1 preforaminale destra
+E: Ernia del disco L2-L3 preforaminale sinistra
+Domanda 92: (codice domanda: ssm202110233404)
+Una donna di 64 anni porta in visione al neurochirurgo un esame del campo visivo che evidenzia la presenza di una emianopsia
+laterale omonima sinistra. Si richiede, quale approfondimento diagnostico, una RM dell'encefalo.
+Quale tra le seguenti lesioni ci si aspetta di riscontrare alla RM?
+A: Processo occupante spazio occipitale destro
+B: Processo occupante spazio occipitale sinistro
+C: Processo occupante spazio endo-orbitario sinistro
+D: Microadenoma ipofisario
+E: Meningioma della clinoide anteriore di sinistra
+Domanda 93: (codice domanda: ssm202110233454)
+Un uomo di 75 anni, cardiopatico, iperteso, lamenta improvviso calo del visus in OD.
+[IMAGE]
+Con riferimento al quadro clinico ed alla fotografia del fondo oculare sovrastante, la diagnosi più probabile è:
+A: Occlusione venosa centrale
+B: Retinopatia diabetica non proliferante
+C: Retinite sierosa centrale
+D: Occlusione venosa di branca
+E: Degenerazione maculare neovascolare legata all'età
+Domanda 94: (codice domanda: ssm202110233504)
+Una donna di 50 anni, diabetica e ipertesa, già sottoposta in OD a intervento di asportazione della cataratta con inserimento di
+cristallino artificiale 2 anni prima, si reca dall'oftalmologo di fiducia lamentando calo del visus proprio in OD negli ultimi 2 mesi.
+Riferisce di aver effettuato circa 1 mese prima una fluorangiografia, risultata nella norma in OO, nell'ambito dei controlli
+periodici a cui viene sottoposta per la patologia diabetica. Il visus risulta essere 5/10 non migliorabili con correzione ottica. Qual
+è la diagnosi più probabile?
+A: Cataratta secondaria
+B: Retinopatia diabetica
+C: Corioretinopatia sierosa centrale
+D: Neurite ottica
+E: Glaucoma
+Domanda 95: (codice domanda: ssm202110233554)
+Un uomo di 37 anni si reca dall'oculista perché ha notato riduzione dell'acuità visiva nella guida notturna e specie nel leggere il
+giornale, che deve necessariamente allontanare. Riferisce di essere preoccupato perché fino a qualche anno prima era sempre
+stato il suo vanto riuscire a vedere a distanza molto meglio dei suoi amici. E' più probabile che l'uomo:
+A: sia ipermetrope
+B: sia miope
+C: abbia un principio di cataratta
+D: abbia una maculopatia
+E: abbia una congiuntivite cronica
+Domanda 96: (codice domanda: ssm202110233604)
+Un uomo di 59 anni in buone condizioni di salute, presenta un carcinoma squamoso del solco gengivo-buccale di sinistra,
+cT4aN2cM0. E' presente massiva infiltrazione della mandibola alla RM con contrasto. Una corretta proposta terapeutica prevede:
+A: Resezione segmentale di mandibola, svuotamento linfonodale bilaterale e terapia adiuvante
+B: Resezione marginale di mandibola, svuotamento linfonodale sinistro e terapia adiuvante
+C: Ipertermia
+D: Terapia palliativa
+E: Elettrochemioterapia
+Domanda 97: (codice domanda: ssm202110233654)
+L'adenoma pleomorfo:
+A: E' un tumore benigno delle ghiandole salivari
+B: E' un tumore a basso grado di malignità delle ghiandole salivari
+C: E' un tumore ad alto grado di malignità delle ghiandole salivari
+D: E' un tumore esclusivo della ghiandola parotide
+E: E' un tumore noto anche come tumore di Warthin
+Domanda 98: (codice domanda: ssm202110233704)
+Una donna viene sottoposta a tiroidectomia totale per struma tiroideo. Nel post-operatorio presenta disfonia. Qual è il sospetto
+clinico?
+A: Paralisi cordale iatrogena
+B: Emorragia
+C: Ipocalcemia iatrogena
+D: Ipotiroidismo
+E: Ipercalcemia reattiva
+Domanda 99: (codice domanda: ssm202110233754)
+Un uomo presenta un soffio meso-tele-sistolico 3/6 alla punta, accompagnato da click meso-sistolico. Secondo la classificazione
+fisiopatologica di Carpentier dell'insufficienza mitralica, a quale tipo appartiene un'insufficienza mitralica dovuta, come descritto
+nello scenario, a prolasso della mitrale?
+A: Tipo II
+B: Tipo 0
+C: Tipo I
+D: Tipo IIIA
+E: Tipo IIIB
+Domanda 100: (codice domanda: ssm202110233804)
+A causa di un trauma contusivo, un giovane in buone condizioni, riporta la frattura della X costa destra e uno pneumotorace
+apicale di circa il 15%. Non è presente dispnea e la SpO2 in aria ambiente è nei limiti della norma. Si dovrà procedere a:
+A: Osservazione e controllo con RX torace dopo 24 ore
+B: Drenaggio del cavo pleurico con tubo 28 Fr
+C: Sintesi chirurgica della frattura costale e drenaggio del cavo pleurico
+D: Toracotomia d'urgenza con pleurodesi
+E: Intubazione e ventilazione a pressione positiva
+Domanda 101: (codice domanda: ssm202110233854)
+Ad un uomo di 75 anni è stato riscontrato mediante ecografia un aneurisma dell'aorta addominale di 6,0 centimetri di diametro
+trasverso. Scegliere l'opzione corretta tra le seguenti:
+A: Valutazione per trattamento chirurgico/interventistico
+B: Controllo ecografico tra 6 mesi e, se il diametro aumenta, valutazione per intervento chirurgico
+C: Controllo ecografico tra 1 anno e, se il diametro aumenta, valutazione per intervento chirurgico
+D: Nessun controllo, né trattamento
+E: Impostazione di terapia anticoagulante e controllo dei valori della pressione arteriosa
+Domanda 102: (codice domanda: ssm202110233904)
+Un uomo di 70 anni presenta claudicatio intermittens che compare dopo 100 metri di marcia. Quale tra le seguenti NON è una
+possibile diagnosi differenziale?
+A: Miocardite
+B: Aterosclerosi
+C: Aneurisma dell'arteria iliaca
+D: Claudicatio neurogena
+E: Arterite periferica
+Domanda 103: (codice domanda: ssm202110233954)
+Un giovane di 26 anni, senza alcuna precedente storia clinica di rilievo, giunge in Pronto Soccorso in fibrillazione ventricolare, e
+nonostante le manovre rianimatorie muore. Si esegue riscontro diagnostico necroscopico durante il quale si osserva ipertrofia del
+ventricolo sinistro e in particolare del setto interventricolare.
+All'esame istologico è presente disordine delle fibre miocardiche. Il quadro osservato è compatibile con:
+A: Cardiomiopatia ipertrofica
+B: Cardiomiopatia infiltrativa
+C: Cardiomiopatia dilatativa
+D: Cardiomiopatia aritmogena
+E: Miocardite
+Domanda 104: (codice domanda: ssm202110234004)
+In un soggetto di sesso femminile di 40 anni è presente una lesione bilaterale simmetrica biancastra reticolare del cavo orale; si
+effettua prelievo bioptico della lesione e all'esame istologico si osserva acantosi, paracheratosi e intenso infiltrato linfocitario
+sottoepiteliale "a banda", con colliquazione della membrana basale; il quadro è compatibile con:
+A: Lichen Planus Orale
+B: Leucoplachia villosa proliferativa
+C: LES
+D: Carcinoma squamo-cellulare
+E: Linfoma a cellule T associato alle mucose
+Domanda 105: (codice domanda: ssm202110234054)
+Una donna di 48 anni presenta secrezione monolaterale siero-ematica dal capezzolo di destra da circa 6 mesi. L'ecografia
+mammaria rileva un'ectasia duttale in sede retroareolare con una formazione solida endoluminale di 1,5 cm. di diametro. L'esame
+istologico su core biopsy rileva la presenza di un tessuto costituito da proiezioni arborescenti con asse fibro-vascolare ben
+evidente, con doppio rivestimento mioepiteliale-epiteliale, in assenza di significative atipie. Qual è la diagnosi corretta?
+A: Papilloma intraduttale
+B: Carcinoma papillare
+C: Fibroadenoma
+D: Tumore filloide
+E: Modificazione fibro-cistica della mammella
+Domanda 106: (codice domanda: ssm202110234104)
+Un uomo di 35 anni si sottopone a un intervento chirurgico per sospetta neoplasia testicolare. Macroscopicamente la
+neoformazione è di 3 cm di diametro, bianco-grigiastra, ben circoscritta, di aspetto omogeneo e priva di aree emorragiche o
+necrotiche. L'esame istologico mostra una proliferazione di cellule voluminose, uniformi, con nucleo centrale, citoplasma chiaro
+e membrana ben distinta. Tali elementi sono disposti in nidi o cordoni che appaiono circondati da tralci fibrosi contenenti un
+discreto infiltrato linfocitario. Numerose le figure mitotiche. Alle indagini immunoistochimiche le cellule neoplastiche risultano
+positive per CD117, PLAP, OCT3/4, SALL4, SOX17 e D2-40. Quale delle seguenti ipotesi diagnostiche è la più probabile?
+A: Seminoma
+B: Carcinoma embrionario
+C: Teratocarcinoma
+D: Coriocarcinoma
+E: Linfoma a grandi cellule B
+Domanda 107: (codice domanda: ssm202110234154)
+Un uomo di 63 anni è ricoverato da un mese per una leucemia. Durante la degenza sviluppa una grave infezione delle vie
+urinarie, con rapida evoluzione in sepsi e morte. L'emocoltura risulta positiva per Pseudomonas aeruginosa.
+Quale tra i seguenti NON è un fattore di virulenza di Pseudomonas?
+A: Emoagglutinina
+B: Capsula
+C: Pili
+D: Esotossina A
+E: Piocianina
+Domanda 108: (codice domanda: ssm202110234204)
+Una donna di 70 anni riferisce la comparsa di febbre, importanti artromialgie e tosse stizzosa. Il medico ipotizza una infezione da
+virus influenzale.
+Quale tra le seguenti NON è considerata tra le complicanze dell'infezione da virus influenzale?
+A: Epatite
+B: Polmonite virale
+C: Polmonite da sovrainfezione batterica
+D: Pericardite
+E: Encefalite
+Domanda 109: (codice domanda: ssm202110234254)
+Un uomo di 40 anni, presenta proteinuria (8 g/24 h) e quadro elettroforetico caratterizzato da marcata ipoalbuminemia, lieve
+diminuzione della frazione γ e da significativo incremento dell'α2-macroglobulinemia nel picco α2 dell'elettroforesi delle
+sieroproteine. Quale tra le seguenti è la diagnosi corretta?
+A: Sindrome nefrosica
+B: Chetoacidosi
+C: Ittero emolitico
+D: Infarto del miocardio
+E: Mieloma
+Domanda 110: (codice domanda: ssm202110234304)
+Una donna di 36 anni, con anamnesi positiva per crisi ipertensive, esegue una TC come approfondimento diagnostico per un
+sospetto di litiasi renale. Il referto evidenzia la presenza di una massa del surrene sinistro. Quale condizione tra le seguenti è più
+probabile e quale approfondimento diagnostico è opportuno richiedere a tale scopo?
+A: Feocromocitoma; determinazione dei livelli di catecolamine e dei loro metaboliti nelle urine delle 24h
+B: Diabete mellito; glicemia a digiuno
+C: Gravidanza; dosaggio Beta-HCG nelle urine
+D: Ipertrigliceridemia; dosaggio plasmatico dei trigliceridi
+E: Ascesso renale; risonanza magnetica addominale con contrasto
+Domanda 111: (codice domanda: ssm202110234354)
+Uomo di 62 anni si presenta in Pronto Soccorso con dolore toracico acuto interscapolare con rilievo di riduzione asimmetrica dei
+polsi arteriosi. Il medico di Pronto Soccorso pone il sospetto di sindrome aortica acuta. Il medico radiologo pone diagnosi di
+dissecazione dell'aorta toraco-addominale. Quale è il segno patognomonico di tale patologia?
+A: Flap intimale aortico visualizzabile alla TC dopo somministrazione di mdc
+B: Flap intimale aortico all'esame TC senza mdc
+C: Raccolta di mezzo di contrasto esterno al lume aortico visualizzabile alla RM basale
+D: Spandimento di mezzo di contrasto esterno al lume aortico alla PET
+E: Rilievo di flusso demodulato all'indagine ecografica con mdc
+Domanda 112: (codice domanda: ssm202110234404)
+Quale dei seguenti segni è patognomonico di ictus ischemico in fase iperacuta alla TC senza mdc dell'encefalo?
+A: Iperdensità spontanea dell'arteria cerebrale media
+B: Presenza di infarcimento ematico corticale
+C: Ipodensità cortico-sottocorticale a margini netti
+D: Dilatazione ex-vacuo ventricolare
+E: Area malacica cortico-sottocorticale
+Domanda 113: (codice domanda: ssm202110234454)
+Un uomo di 40 anni giunge in Pronto Soccorso per forte dolore al fianco destro con manovra di Giordano francamente positiva.
+L'esame ecografico mostra idronefrosi di I-II grado ma non visualizza formazioni litiasiche.
+Quale ulteriore esame di diagnostica per immagini dovrebbe richiedere il medico?
+A: TC addome senza mezzo di contrasto
+B: Cistografia retrograda e minzionale
+C: Urografia endovenosa
+D: Risonanza magnetica dell'addome con mezzo di contrasto
+E: Risonanza magnetica dell'addome senza mezzo di contrasto
+Domanda 114: (codice domanda: ssm202110234504)
+Un uomo di 80 anni giunge in Pronto Soccorso per progressiva insorgenza di cefalea e sopore ingravescente. In anamnesi i
+familiari riportano un trauma cranico di lieve entità. Viene eseguita una TC dell'encefalo che evidenzia un ematoma sottodurale.
+Quale delle seguenti affermazioni è vera relativamente all'aspetto del sangue alla TC?
+A: Un sanguinamento acuto appare alla TC come una lesione iperdensa, con valori di unità di Hounsfield (HU) tra
++60 e +90
+B: Un sanguinamento acuto appare alla TC come una lesione iperdensa, con valori di unità di Hounsfield (HU) tra
+-60 e -90
+C: Un sanguinamento acuto appare alla TC come una lesione ipodensa, con valori di unità di Hounsfield (HU) tra
++60 e +90
+D: Un sanguinamento acuto appare alla TC sempre isodenso
+E: L'aspetto del sangue da sanguinamento è iperintenso nelle fasi acute
+Domanda 115: (codice domanda: ssm202110234554)
+Un uomo di 36 anni giunge in Pronto Soccorso per un trauma sportivo con forte dolore al mesopiede. La freccia nella radiografia
+dimostra una frattura, particolarmente evidente nella proiezione laterale, con piccolo distacco osseo.
+[IMAGE]
+Qual è l'osso interessato?
+A: Scafoide del tarso (o navicolare)
+B: Cuneiforme laterale
+C: Cuneiforme intermedio
+D: Cuneiforme mediale
+E: Cuboide
+Domanda 116: (codice domanda: ssm202110234604)
+Un uomo di 67 anni viene portato in Pronto Soccorso dai familiari in stato confusionale e presenta Glasgow Coma Scale pari a
+11.
+[IMAGE]
+Viene eseguita una indagine TC in urgenza che mette in evidenza il quadro riportato nell'immagine, che corrisponde a:
+A: emorragia parenchimale parieto-occipitale sinistra
+B: nessun rilievo patologico, è necessario eseguire RM
+C: emorragia epidurale parieto-occipitale sinistra
+D: emorragia parenchimale parieto-occipitale destra
+E: emorragia subdurale parieto-occipitale sinistra
+Domanda 117: (codice domanda: ssm202110234654)
+In un uomo di 74 anni, cardiopatico e con ridotta funzionalità respiratoria viene riscontrato un nodulo polmonare periferico di 2
+cm di diametro. Sulla biopsia è posta diagnosi di adenocarcinoma TTF-1 positivo. Lo stadio clinico è T1 N0 M0.
+Quale tra le seguenti opzioni terapeutiche è la più appropriata?
+A: Radioterapia stereotassica con dose ablativa-radicale
+B: Controllo attivo a cadenza annuale
+C: Immunoterapia
+D: Chemioterapia
+E: Chemio-immunoterapia
+Domanda 118: (codice domanda: ssm202110234704)
+Una donna di 45 anni con storia di abuso di stupefacenti giunge al Pronto Soccorso in coma e depressione respiratoria; viene
+somministrato naloxone cloridrato 0,4 mg per via endovenosa in quanto:
+A: Antagonista degli oppiacei
+B: Agonista degli oppiacei
+C: Ha gli stessi effetti del fentanile
+D: Somministrato per via endovenosa per la prevenzione della sindrome astinenziale
+E: Efficace anche nella depressione respiratoria da benzodiazepine
+Domanda 119: (codice domanda: ssm202110234754)
+Un giovane di 23 anni viene condotto in Pronto Soccorso in stato di coma e insufficienza respiratoria acuta grave; il quadro
+evolve in arresto respiratorio. Vengono effettuati alcuni tentativi infruttuosi di intubazione tracheale per cui si rende necessario
+procedere a cricotiroidotomia di emergenza. La cricotiroidotomia è indicata quando:
+A: E' impossibile intubare ed ossigenare ("Can't intubate, can't oxygenate")
+B: Si devono garantire alti volumi di ventilazione
+C: E' presente un rischio emorragico
+D: Il giovane è ipercapnico
+E: Il giovane è ipossiemico
+Domanda 120: (codice domanda: ssm202110234804)
+Una donna di 67 anni viene ricoverata per embolia polmonare acuta e viene avviata la terapia anticoagulante con eparina sodica
+endovena. Durante la terza giornata di ricovero perde coscienza e presenta ipertonia diffusa ai quattro arti ed instabilità
+emodinamica. La causa più probabile e verosimile dell'attuale condizione clinica della donna è:
+A: Emorragia cerebrale
+B: Shock settico
+C: Iperglicemia
+D: Disturbo psicotico acuto
+E: Iperammoniemia
+Domanda 121: (codice domanda: ssm202110234854)
+Una donna è allettata per una frattura di femore destro. Durante il ricovero, in attesa di intervento, lamenta improvvisamente
+sensazione di mancanza d'aria e dolore toracico. Viene contattato l'ortopedico di guardia, che chiama il rianimatore, il quale la
+trova agitata, dispnoica e ipotesa. Il medico rianimatore prescrive immediatamente:
+A: Angio-TC nel sospetto di embolia polmonare acuta
+B: Farmaci sedativi perché ritiene che la donna abbia un attacco di panico
+C: Una dose carico di 500 mL di cristalloidi per contrastare la reazione vaso-vagale
+D: Una valutazione infettivologica nel sospetto di shock settico
+E: Una dose carico di 250 mL di cristalloidi nel sospetto di shock settico
+Domanda 122: (codice domanda: ssm202110234904)
+Un uomo di 56 anni viene accompagnato in Pronto Soccorso dopo essere stato trovato incosciente a terra. Alla prima valutazione
+in sala emergenza egli apre gli occhi alla chiamata, localizza con gli arti lo stimolo doloroso ed emette dei lamenti.
+Qual è il suo punteggio di Glasgow Coma Scale (GCS)?
+A: 10
+B: 15
+C: 0
+D: 3
+E: 6
+Domanda 123: (codice domanda: ssm202110234954)
+Un uomo di 47 anni, anamnesi muta, riferisce di avvertire "sapore metallico" in bocca qualche minuto dopo l'esecuzione di
+blocco interscalenico in vista di un intervento di artroscopia di spalla.
+Quale potrebbe essere la causa di questa condizione?
+A: Tossicità sistemica da anestetici locali
+B: Mancato digiuno preoperatorio
+C: Ipotensione arteriosa
+D: Fibrillazione ventricolare
+E: Attacco psicotico
+Domanda 124: (codice domanda: ssm202110235004)
+Si viene chiamati a valutare un uomo di 77 anni (in anamnesi cardiopatia ischemica, stabile dopo rivascolarizzazione 3 anni
+prima) che dovrà sottoporsi ad artroscopia di ginocchio in anestesia locoregionale. La valutazione dell'anestesista deve
+necessariamente prevedere, tra le altre cose:
+A: elettrocardiogramma e consenso informato
+B: spirometria e consenso informato
+C: curva glicemica e consenso informato
+D: verifica validità assicurazione sanitaria privata e consenso informato
+E: indicazione all'intervento da parte del MMG e consenso informato
+Domanda 125: (codice domanda: ssm202110235054)
+In un paziente di 77 anni (in anamnesi cardiopatia ischemica rivascolarizzata tramite PTCA + stent qualche anno prima),
+ricoverato in rianimazione e sottoposto a ventilazione meccanica per shock settico ed insufficienza respiratoria, viene posizionato
+un catetere di Swan-Ganz come monitoraggio emodinamico invasivo. Pressione venosa centrale e Pressione di incuneamento
+risultano rispettivamente pari a 5 mmHg e 8 mmHg.
+Quale stato emodinamico si sospetta?
+A: Ipovolemia (relativa o assoluta)
+B: Shock cardiogeno
+C: Disfunzione diastolica ventricolare sinistra
+D: Grave disfunzione ventricolare destra
+E: Tamponamento cardiaco
+Domanda 126: (codice domanda: ssm202110235104)
+Un uomo di 66 anni viene sottoposto a un intervento di bypass aortocoronarico.
+Quando sarebbe consigliabile l'inizio della riabilitazione cardiovascolare?
+A: Entro 30 giorni
+B: Tra 10 e 12 mesi
+C: Immediatamente se il quadro clinico è ancora sintomatico per angina
+D: La riabilitazione cardiovascolare non è indicata in caso di bypass aortocoronarico
+E: Tra 6 ed 8 mesi
+Domanda 127: (codice domanda: ssm202110235154)
+Si valuta un uomo di 51 anni affetto da sindrome da conflitto della cuffia dei rotatori.
+Quale dovrebbe essere il primo obiettivo della terapia riabilitativa tra i seguenti?
+A: Migliorare la stabilità della scapola
+B: Ripristinare le scorte di vitamina D, classicamente ridotte in questi casi
+C: Migliorare l'elasticità del legamento collaterale mediale
+D: Ripristinare la sensibilità delle ultime 3 dita del piede
+E: Non è prevista terapia riabilitativa per i pazienti affetti da sindrome da conflitto della cuffia dei rotatori
+Domanda 128: (codice domanda: ssm202110235204)
+Un ragazzo di 27 anni è inviato a consulenza genetica dal centro di procreazione medicalmente assistita. Egli ha effettuato uno
+spermiogramma, che ha evidenziato azoospermia, e un'ecografia testicolare che ha individuato un'agenesia bilaterale dei dotti
+deferenti. Tale riscontro è fortemente indicativo per:
+A: Fibrosi cistica
+B: Malattia di Von Hippel-Lindau
+C: Sclerosi Tuberosa
+D: Sindrome 47,XYY
+E: Sindrome di Klinefelter
+Domanda 129: (codice domanda: ssm202110235254)
+Quale delle seguenti benzodiazepine è ritenuta a brevissima emivita?
+A: Midazolam
+B: Diazepam
+C: Clordiazepossido
+D: Clonazepam
+E: Delorazepam
+Domanda 130: (codice domanda: ssm202110235304)
+In caso di leucemie e linfomi, vengono utilizzati gli inibitori della diidrofolico reduttasi come antimetaboliti.
+Quale farmaco tra questi utilizza tale meccanismo di azione?
+A: Metotrexate
+B: Doxorubicina
+C: Citarabina
+D: 6-mercaptopurina
+E: Fludarabina
+Domanda 131: (codice domanda: ssm202110235354)
+Una donna di 57 anni assume abitualmente amiodarone per una fibrillazione atriale.
+Quale tra i seguenti NON è un effetto collaterale tipico dell'amiodarone?
+A: Colelitiasi
+B: Dermatite
+C: Disturbi visivi
+D: Ipotiroidismo
+E: Tossicità polmonare correlata alle dosi
+Domanda 132: (codice domanda: ssm202110235404)
+Si presenta in un Pronto Soccorso in Italia un adolescente che presenta sintomi di paralisi flaccida acuta; in quali dei seguenti casi
+dobbiamo sospettare una poliomielite da virus Wild Type (WPV) tipo 1?
+A: Nel caso sia di recente provenienza dal Pakistan o dall'Afghanistan, dove il WPV1 è ancora presente
+B: Nel caso sia di recente provenienza dalla Cina, dove il WPV1 è ancora presente
+C: Nel caso sia di recente provenienza dalla Germania o dalla Francia, dove il WPV1 è stato reintrodotto attraverso
+movimenti migratori
+D: Nel caso sia di recente provenienza dal Corno d'Africa, dove il WPV1 è ancora presente
+E: In nessun caso, poiché la poliomielite è stata dichiarata eradicata dall'OMS
+Domanda 133: (codice domanda: ssm202110235454)
+Quale delle seguenti affermazioni è corretta:
+A: La prevenzione primaria consente di ridurre l'incidenza in funzione della quota di casi attribuibile al fattore di
+rischio bersaglio dell'intervento preventivo
+B: La prevenzione primaria consente di ridurre la prevalenza ma non l'incidenza della malattia
+C: La prevenzione primaria comprende interventi di promozione ma non di protezione della salute
+D: La prevenzione secondaria mira a ridurre l'esposizione ai fattori di rischio
+E: La prevenzione secondaria interviene su soggetti già sintomatici
+Domanda 134: (codice domanda: ssm202110235504)
+In relazione alla legge 833/78 istitutiva del SSN indicare quale delle seguenti affermazioni è FALSA:
+A: Ha previsto la costituzione delle Aziende Sanitarie Locali
+B: Ha previsto la costituzione delle Unità Sanitarie Locali
+C: E' stata preceduta dallo scioglimento degli enti mutualistici
+D: Ha previsto l'integrazione dell'assistenza ospedaliera nelle Unità Sanitarie Locali
+E: Non ha previsto un rapporto di lavoro dipendente dal SSN per i medici di medicina generale
+Domanda 135: (codice domanda: ssm202110235554)
+Indicare quale delle seguenti affermazioni sulla composizione dei vaccini è vera:
+A: Anti-morbillo-rosolia-parotite-varicella è costituito da virus vivi attenuati
+B: Anti-poliomielite IPV è costituito da virus vivi attenuati
+C: Anti-pertosse è costituito da antigeni capsulari coniugati
+D: Anti-epatite A è costituito da antigeni di superficie del virus
+E: Anti-meningococco B è costituito da antigeni capsulari coniugati
+Domanda 136: (codice domanda: ssm202110235604)
+Quale di queste affermazioni è corretta riguardo al benzene:
+A: E' un cancerogeno certo e può provocare leucemie
+B: E' un cancerogeno certo e può provocare mesotelioma peritoneale
+C: E' un cancerogeno certo e può provocare mesotelioma pleurico
+D: Non è un cancerogeno certo, può provocare encefalomielite mialgica
+E: Non è un cancerogeno certo, può provocare astenia
+Domanda 137: (codice domanda: ssm202110235654)
+Un uomo di 70 anni, in gioventù, ha lavorato come coibentatore nella cantieristica navale e dieci anni or sono ha subito
+trattamento radioterapico per un linfoma a localizzazione mediastinica. Da alcuni mesi lamenta dispnea, astenia, febbricola e calo
+ponderale. L'RX del torace rivela un versamento pleurico sinistro. Sottoposto a toracoscopia, viene effettuato prelievo bioptico
+sulla pleura parietale. L'indagine istologica depone per un mesotelioma pleurico maligno. Quale tra questi fattori di rischio NON
+è correlato alla neoplasia?
+A: Fumo di sigaretta
+B: Inalazione di fibre di amianto
+C: Inalazione di fibre minerali (erionite) in particolari contesti geografici
+D: Esposizioni a radiazioni ionizzanti a seguito di applicazioni terapeutiche
+E: Infezione da virus SV40
+Domanda 138: (codice domanda: ssm202110235704)
+Un dirigente medico in servizio da ormai 12 anni, quasi tutti i giorni, durante la pausa pranzo si reca presso la mensa della
+struttura ospedaliera di appartenenza. Stanco del solito menù, un giorno decide di pranzare presso un noto ristorante in centro
+città. Durante il tragitto in moto, egli viene però investito da un'automobile, riportando una frattura bi-ossea di gamba e alcune
+escoriazioni.
+A quale tipologia di indennizzo può accedere il medico, per l'evento occorsogli?
+A: Nessun diritto ad indennizzo
+B: Infortunio in itinere
+C: Infortunio sul lavoro
+D: Malattia professionale
+E: Equo indennizzo
+Domanda 139: (codice domanda: ssm202110235754)
+Si presenta in consultorio una ragazza di 16 anni alla decima settimana di gravidanza, che esprime volontà di interromperla.
+Per procedere ad interruzione cosa prevede in questo caso la normativa vigente?
+A: La ragazza può essere sottoposta ad interruzione volontaria della gravidanza se esprime l'assenso chi esercita sulla
+stessa la tutela o la responsabilità genitoriale. In caso di pareri contrari o difformi è necessario che il medico interpelli
+formalmente il giudice tutelare
+B: E' sempre necessario avere il parere del giudice tutelare per poter procedere
+C: E' sufficiente il parere sottoscritto dalla minore per poter procedere
+D: E' sufficiente il parere di chi esercita la responsabilità genitoriale seppur difforme dal parere della ragazza minore
+E: E' necessario sentire il parere anche del padre biologico se maggiorenne
+Domanda 140: (codice domanda: ssm202110235804)
+Quale è la misura di associazione fornita da un modello di regressione di Cox?
+A: Hazard ratio
+B: Risk ratio
+C: Odds ratio
+D: Risk difference
+E: Mean difference
