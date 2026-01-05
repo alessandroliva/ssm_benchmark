@@ -3,7 +3,7 @@
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-CC--BY--NC%204.0-orange)](https://creativecommons.org/licenses/by-nc/4.0/deed.en)
 
-## tldr 
+## tl;dr: 
 
 - 📚 SSM exam based benchmark, 2020–2025, multiple choice format, multimodal
 - 🌀 Multiple-choice options are auto-scrambled
